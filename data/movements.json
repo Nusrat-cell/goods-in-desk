@@ -1,0 +1,122 @@
+[
+  {
+    "date": "2026-11-18",
+    "sku": "FS-27",
+    "qty": -10,
+    "reason": "production"
+  },
+  {
+    "date": "2026-11-30",
+    "sku": "FS-27",
+    "qty": -15,
+    "reason": "production"
+  },
+  {
+    "date": "2026-12-04",
+    "sku": "FS-27",
+    "qty": -10,
+    "reason": "production"
+  },
+  {
+    "date": "2026-12-10",
+    "sku": "FS-27",
+    "qty": -10,
+    "reason": "production"
+  },
+  {
+    "date": "2026-11-19",
+    "sku": "AD-01",
+    "qty": -15,
+    "reason": "production"
+  },
+  {
+    "date": "2026-12-01",
+    "sku": "AD-01",
+    "qty": -20,
+    "reason": "production"
+  },
+  {
+    "date": "2026-12-09",
+    "sku": "AD-01",
+    "qty": -20,
+    "reason": "production"
+  },
+  {
+    "date": "2026-11-18",
+    "sku": "FA-M6",
+    "qty": -120,
+    "reason": "production"
+  },
+  {
+    "date": "2026-11-30",
+    "sku": "FA-M6",
+    "qty": -150,
+    "reason": "production"
+  },
+  {
+    "date": "2026-12-07",
+    "sku": "FA-M6",
+    "qty": -110,
+    "reason": "production"
+  },
+  {
+    "date": "2026-12-11",
+    "sku": "FA-M6",
+    "qty": -100,
+    "reason": "production"
+  },
+  {
+    "date": "2026-11-20",
+    "sku": "GL-M",
+    "qty": -10,
+    "reason": "production"
+  },
+  {
+    "date": "2026-12-02",
+    "sku": "GL-M",
+    "qty": -8,
+    "reason": "production"
+  },
+  {
+    "date": "2026-12-09",
+    "sku": "GL-M",
+    "qty": -8,
+    "reason": "production"
+  },
+  {
+    "date": "2026-12-12",
+    "sku": "GL-M",
+    "qty": -8,
+    "reason": "production"
+  },
+  {
+    "date": "2026-11-19",
+    "sku": "RS-500",
+    "qty": -5,
+    "reason": "production"
+  },
+  {
+    "date": "2026-12-02",
+    "sku": "RS-500",
+    "qty": -6,
+    "reason": "production"
+  },
+  {
+    "date": "2026-12-10",
+    "sku": "RS-500",
+    "qty": -6,
+    "reason": "production"
+  },
+  {
+    "date": "2026-12-03",
+    "sku": "NB-10",
+    "qty": -4,
+    "reason": "production"
+  },
+  {
+    "date": "2026-12-11",
+    "sku": "NB-10",
+    "qty": -4,
+    "reason": "production"
+  }
+]

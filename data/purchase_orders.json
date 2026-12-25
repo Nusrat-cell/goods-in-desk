@@ -1,0 +1,78 @@
+[
+  {
+    "po": "PO-1001",
+    "supplier": "Nordform",
+    "ordered": "2026-11-16",
+    "promised": "2026-11-25",
+    "lines": [
+      {
+        "sku": "FS-27",
+        "qty": 40
+      },
+      {
+        "sku": "AD-01",
+        "qty": 30
+      }
+    ]
+  },
+  {
+    "po": "PO-1002",
+    "supplier": "Skruer og Co",
+    "ordered": "2026-11-20",
+    "promised": "2026-11-24",
+    "lines": [
+      {
+        "sku": "FA-M6",
+        "qty": 300
+      }
+    ]
+  },
+  {
+    "po": "PO-1003",
+    "supplier": "Polyline",
+    "ordered": "2026-11-23",
+    "promised": "2026-12-07",
+    "lines": [
+      {
+        "sku": "RS-500",
+        "qty": 12
+      }
+    ]
+  },
+  {
+    "po": "PO-1004",
+    "supplier": "Lab Supply",
+    "ordered": "2026-12-01",
+    "promised": "2026-12-04",
+    "lines": [
+      {
+        "sku": "GL-M",
+        "qty": 20
+      }
+    ]
+  },
+  {
+    "po": "PO-1005",
+    "supplier": "Nordform",
+    "ordered": "2026-12-08",
+    "promised": "2026-12-18",
+    "lines": [
+      {
+        "sku": "FS-27",
+        "qty": 40
+      }
+    ]
+  },
+  {
+    "po": "PO-1006",
+    "supplier": "Polyline",
+    "ordered": "2026-11-18",
+    "promised": "2026-12-01",
+    "lines": [
+      {
+        "sku": "RS-500",
+        "qty": 6
+      }
+    ]
+  }
+]
